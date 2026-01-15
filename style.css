@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    font-family: 'Georgia', serif;
+    color: #f4e4c1;
+    min-height: 100vh;
+}
+
+header {
+    background: url('images/background.jpg') center/cover no-repeat fixed;
+    min-height: 100vh;
+}
+
+header h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 6rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    color: yellow;
+
+}
+
+nav {
+    position: absolute;
+    top: 40px;
+    right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 20px;
+    color: yellow;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.menu,
+.formule {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+}
+
+.formules-container {
+    max-width: 1200px;
+    margin: 80px auto 50px;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.formule {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.formule:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+}
+
+.menu h2,
+.formule h3 {
+    color: #d4af37;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.formule h3 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.formule p {
+    color: #f4e4c1;
+    font-size: 1.2em;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.formule .price-formule {
+    font-size: 2em;
+    color: #d4af37;
+    font-weight: bold;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.5);
+}
+
+.menu {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px 50px;
+}
+
+.menu h2 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.menu h2::after {
+    content: '✦';
+    display: block;
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.menu h2::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu ul li {
+    margin-bottom: 20px;
+    padding: 15px 0;
+    border-bottom: 1px dotted rgba(212, 175, 55, 0.3);
+    font-size: 1.3em;
+    color: #f4e4c1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul li:last-child {
+    border-bottom: none;
+}
+
+.menu ul li .price {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.1em;
+    flex-shrink: 0;
+    margin-left: 15px;
+}
+
+.menu ul li .price::before {
+    content: '';
+    display: inline-block;
+    width: 200px;
+    margin-right: 15px;
+    border-bottom: 2px dotted rgba(212, 175, 55, 0.5);
+    vertical-align: middle;
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    border-top: 2px solid #d4af37;
+    padding: 30px;
+    text-align: center;
+    margin-top: 50px;
+    color: #f4e4c1;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.95em;
+}
+
+@media (max-width: 768px) {
+    .formules-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .formule {
+        max-width: 100%;
+    }
+
+    .menu {
+        padding: 30px 20px;
+        margin: 30px 20px;
+    }
+
+    .menu h2 {
+        font-size: 1.5em;
+    }
+
+    .menu ul li {
+        font-size: 1.1em;
+    }
+
+    .menu ul li .price::before {
+        width: 50px;
+        min-width: 30px;
+    }
+
+    .menu ul li .price {
+        font-size: 1em;
+        margin-left: 10px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    header nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
